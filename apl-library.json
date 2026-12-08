@@ -1,0 +1,20 @@
+{
+  "name": "incre_ml",
+  "package": "incre-ml",
+  "version": "1.0.0",
+  "title": "مكتبة incre_ml للغة APL",
+  "description": "مكتبة incre_ml للغة APL. كلمات عربية للغة APL تلف حزمة incre_ml.",
+  "entry": "incre_ml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "incre-ml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "incre_ml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-incre_ml"
+}
