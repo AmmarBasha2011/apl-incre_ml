@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة incre_ml للغة APL
 
 مكتبة incre_ml للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `incre_ml`.
